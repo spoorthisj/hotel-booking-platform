@@ -16,6 +16,7 @@ a:visited {
         
       
       font-family: 'Nunito', sans-serif;
+      overflow-x: hidden;
     }
     h1, h2, h3, h4, h5 {
       font-family: 'Poppins', sans-serif;
@@ -40,7 +41,7 @@ a:visited {
     linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
     url("https://themewagon.github.io/restoran/img/bg-hero.jpg");
     
-    height:100vh;
+    min-height:100vh;
     
     background-repeat:no-repeat;
     background-size:cover;
@@ -57,9 +58,10 @@ a:visited {
     display:flex;
     justify-content:space-between;
     align-items:center;
-    height:100px;
+    min-height:100px;
     
-    padding:0 80px;
+    padding:18px 80px;
+    gap:24px;
     }
     
     .logo a{
@@ -73,6 +75,8 @@ a:visited {
     display:flex;
     align-items:center;
     gap:30px;
+    flex-wrap:wrap;
+    justify-content:flex-end;
     }
     
     .nav-links a{
@@ -107,7 +111,8 @@ a:visited {
     justify-content:space-between;
     align-items:center;
     
-    padding:0 120px;
+    padding:120px clamp(24px, 8vw, 120px) 60px;
+    gap:48px;
     }
     
     
@@ -127,7 +132,7 @@ a:visited {
     
     font-size:20px;
     
-    width:550px;
+      max-width:550px;
     
     line-height:1.6;
     
@@ -154,8 +159,9 @@ a:visited {
     
     .hero-image{
     
-    width:500px;
-    height:500px;
+    width:min(42vw, 500px);
+    aspect-ratio:1;
+    flex:0 1 500px;
     
     background-image:url("https://themewagon.github.io/restoran/img/hero.png");
     
@@ -184,7 +190,7 @@ a:visited {
     
     .services{
     
-    height:450px;
+    min-height:450px;
     
     display:flex;
     
@@ -194,7 +200,8 @@ a:visited {
     
     gap:40px;
     
-    padding:40px;
+    padding:60px clamp(20px, 6vw, 80px);
+    flex-wrap:wrap;
     }
     
     
@@ -202,8 +209,8 @@ a:visited {
     
     .service-card{
     
-    width:300px;
-    height:300px;
+    width:min(100%, 300px);
+    min-height:300px;
     
     background:white;
     
@@ -298,8 +305,9 @@ a:visited {
       }
       .about-container{
         display:flex;
-        padding:80px 120px;
+        padding:80px clamp(24px, 8vw, 120px);
         gap:60px;
+        align-items:center;
       }
       .about-images{
         display:grid;
@@ -373,7 +381,7 @@ a:visited {
       }
       .service-page{
         text-align:center;
-        padding:80px 120px;
+        padding:80px clamp(24px, 8vw, 120px);
       }
       .service-page h4{
         color:orange;
@@ -435,7 +443,7 @@ a:visited {
 .service-card:nth-child(3){ animation-delay:0.6s; }
 .service-card:nth-child(4){ animation-delay:0.8s; }
 .menu-section{
-    padding:80px 120px;
+    padding:80px clamp(24px, 8vw, 120px);
     text-align:center;
   }
   .menu-section h4{
@@ -562,7 +570,7 @@ a:visited {
 }
 /* CONTACT SECTION */
 .contact-section {
-  padding: 80px 120px;
+  padding: 80px clamp(24px, 8vw, 120px);
   text-align: center;
 }
 
@@ -694,7 +702,7 @@ a:visited {
 }
 /* TESTIMONIAL */
 .testimonial-card {
-  width: 300px;
+  width: min(100%, 300px);
   padding: 30px;
   border: 1px solid #ddd;
   border-radius: 10px;
@@ -751,4 +759,205 @@ a:visited {
 
 .testimonial-card:hover span {
   color: white;
+}
+
+img,
+iframe {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+@media (max-width: 1100px) {
+  nav {
+    padding: 18px 32px;
+    align-items: flex-start;
+  }
+
+  .logo a {
+    font-size: 34px;
+  }
+
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a,
+  .pages-link {
+    font-size: 15px;
+  }
+
+  .nav-links button {
+    padding: 12px 22px;
+  }
+
+  .hero-content {
+    padding-top: 130px;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .about-container,
+  .contact-main,
+  .menu-content.active,
+  .menu-items {
+    flex-direction: column;
+  }
+
+  .about-text {
+    max-width: none;
+  }
+
+  .contact-main iframe,
+  .contact-form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  main {
+    min-height: auto;
+  }
+
+  header {
+    position: relative;
+    background: #0f1115;
+  }
+
+  nav {
+    min-height: auto;
+    padding: 16px 20px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 12px 16px;
+  }
+
+  .nav-links a,
+  .pages-link {
+    font-size: 14px;
+  }
+
+  .nav-links button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+
+  .dropdown-menu {
+    top: 34px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 48px 20px 64px;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .hero-text p {
+    width: auto;
+    font-size: 17px;
+  }
+
+  .hero-text button {
+    padding: 14px 32px;
+    font-size: 17px;
+  }
+
+  .hero-image {
+    width: min(82vw, 340px);
+    flex-basis: auto;
+  }
+
+  .services,
+  .service-page,
+  .menu-section,
+  .contact-section,
+  .about-container,
+  section[style*="padding:80px 120px"] {
+    padding: 56px 20px !important;
+  }
+
+  .about-hero {
+    height: 240px;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .about-hero h1 {
+    font-size: 42px;
+  }
+
+  .about-images {
+    gap: 12px;
+  }
+
+  .about-text h1,
+  .service-page h1,
+  .menu-section h1,
+  .contact-section h1 {
+    font-size: 32px;
+  }
+
+  .stats,
+  .contact-info,
+  div[style*="display:flex; justify-content:center"],
+  div[style*="display:flex"][style*="justify-content:center"],
+  div[style*="display:flex"][style*="gap:30px"] {
+    flex-direction: column !important;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .menu-tabs {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .menu-item {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .team-card,
+  .testimonial-card {
+    width: min(100%, 320px);
+  }
+}
+
+@media (max-width: 420px) {
+  .logo a {
+    font-size: 30px;
+  }
+
+  .hero-text h1,
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .menu-item {
+    gap: 12px;
+  }
+
+  .menu-item h3 {
+    font-size: 17px;
+  }
+
+  .menu-item span {
+    margin-left: 0;
+  }
 }
