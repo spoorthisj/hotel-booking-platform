@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact - Restoran</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+    
+    <div class="logo">
+    <a href="">Restoran</a>
+    </div>
+    
+    <div class="nav-links">
+        <a href="index.html" >Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Service</a>
+      <a href="menu.html">Menu</a>
+      <div class="dropdown">
+        <div id="pagesToggle" class="pages-link">
+          Pages <i class="fa-solid fa-caret-down"></i>
+        </div>
+      
+        <div class="dropdown-menu" id="dropdownMenu">
+            <a href="booking.html">Booking</a>
+            <a href="team.html">Our Team</a>
+            <a href="testimonial.html">Testimonial</a>
+          </div>
+      </div>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="booking.html" class="active">
+        <button>Book a Table</button>
+      </a>
+    </div>
+    
+    </nav>
+    </header>
+
+<!-- HERO -->
+<section class="about-hero">
+  <h1 class="fade-down">Contact Us</h1>
+  <p class="breadcrumb fade-down">
+    <span>HOME</span> / PAGES / CONTACT
+  </p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section fade-down">
+
+    <h2 class="section-title">Contact Us</h2>
+<h1>Contact For Any Query</h1>
+
+<!-- CONTACT INFO -->
+<div class="contact-info">
+
+  <div>
+    <h3 class="section-title">Booking</h3>
+    <p><i class="fa-solid fa-envelope"></i> book@example.com</p>
+  </div>
+
+  <div>
+    <h3 class="section-title">General</h3>
+    <p><i class="fa-solid fa-envelope"></i> info@example.com</p>
+  </div>
+
+  <div>
+    <h3 class="section-title">Technical</h3>
+    <p><i class="fa-solid fa-envelope"></i> tech@example.com</p>
+  </div>
+
+</div>
+
+<!-- MAP + FORM -->
+<div class="contact-main">
+
+  <!-- MAP -->
+  <iframe 
+    src="https://maps.google.com/maps?q=bangalore&t=&z=13&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+
+  <!-- FORM -->
+  <form class="contact-form">
+
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+
+    <textarea placeholder="Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+  </form>
+
+</div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<meta charset="UTF-8">
+<title>Booking - Restoran</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+        
+        <div class="logo">
+        <a href="">Restoran</a>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index.html" >Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Service</a>
+          <a href="menu.html">Menu</a>
+          <div class="dropdown">
+            <div id="pagesToggle" class="pages-link">
+              Pages <i class="fa-solid fa-caret-down"></i>
+            </div>
+          
+            <div class="dropdown-menu" id="dropdownMenu">
+              <a href="booking.html" class="active">Booking</a>
+              <a href="team.html">Our Team</a>
+              <a href="testimonial.html">Testimonial</a>
+            </div>
+          </div>
+          <a href="contact.html">Contact</a>
+          <a href="booking.html" class="active">
+            <button>Book a Table</button>
+          </a>
+        </div>
+        
+        </nav>
+        </header>
+    <!-- <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Service</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+      </div> -->
+
+<!-- HERO -->
+<section class="about-hero">
+<h1 class="fade-down">Booking</h1>
+<p class="breadcrumb fade-down">
+<span>HOME</span> / PAGES / BOOKING
+</p>
+</section>
+
+<!-- BOOKING FORM -->
+<section style="padding:80px 120px; text-align:center;">
+
+<h2>Book A Table</h2>
+
+<form id="bookingForm" style="margin-top:30px; display:flex; flex-direction:column; gap:20px; max-width:400px; margin:auto;">
+
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="email" id="email" placeholder="Your Email" required>
+  <input type="text" id="phone" placeholder="Phone Number" required>
+  <input type="date" id="date" required>
+  <input type="time" id="time" required>
+  <input type="number" id="guests" placeholder="No. of Guests" required>
+
+  <button type="submit" style="background:orange; color:white; padding:12px; border:none;">
+    Book Now
+  </button>
+
+</form>
+
+</section>
+<!-- <script>
+    const form = document.getElementById("bookingForm");
+    
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+    
+      const name = document.getElementById("name").value;
+      const date = document.getElementById("date").value;
+      const time = document.getElementById("time").value;
+    
+      const formatted = new Date(`${date}T${time}`).toLocaleString();
+    
+      alert(`Hey ${name}, your table is booked for ${formatted}`);
+      
+      form.reset();
+    });
+    </script> -->
+    <script src="js/script.js"></script>
+</body>
+</html>

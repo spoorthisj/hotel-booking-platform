@@ -1,0 +1,754 @@
+a, a:visited, a:hover, a:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:visited {
+  color: inherit;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    /* font-family:Arial, Helvetica, sans-serif; */
+    }
+    body {
+        
+      
+      font-family: 'Nunito', sans-serif;
+    }
+    h1, h2, h3, h4, h5 {
+      font-family: 'Poppins', sans-serif;
+    }
+    h1 {
+      font-weight: 700;
+    }
+    
+    h2, h3 {
+      font-weight: 600;
+    }
+    
+    p {
+      font-weight: 400;
+      color: #666;
+    }
+    /* HERO SECTION */
+    
+    main{
+    
+    background:
+    linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+    url("https://themewagon.github.io/restoran/img/bg-hero.jpg");
+    
+    height:100vh;
+    
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    
+    display:flex;
+    flex-direction:column;
+    }
+    
+    
+    /* NAVBAR */
+    
+    nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:100px;
+    
+    padding:0 80px;
+    }
+    
+    .logo a{
+    color:orange;
+    font-size:40px;
+    font-weight:bold;
+    text-decoration:none;
+    }
+    
+    .nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    }
+    
+    .nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    }
+    .nav-links a.active{
+        color:orange;
+      }
+    
+      .nav-links button{
+        background:orange;
+        color:white;
+        padding:14px 35px;
+        font-weight:bold;
+        border:none;
+        font-size:16px;
+        cursor:pointer;
+      }
+    
+    
+    /* HERO CONTENT */
+    
+    .hero-content{
+    
+    flex:1;
+    
+    display:flex;
+    
+    justify-content:space-between;
+    align-items:center;
+    
+    padding:0 120px;
+    }
+    
+    
+    /* HERO TEXT */
+    
+    .hero-text h1 {
+      font-size: 60px;
+      color: white;
+      margin-bottom: 20px;
+      line-height: 1.2;
+      max-width: 600px;
+    }
+    
+    .hero-text p{
+    
+    color:white;
+    
+    font-size:20px;
+    
+    width:550px;
+    
+    line-height:1.6;
+    
+    margin-bottom:30px;
+    }
+    
+    .hero-text button{
+    
+    padding:18px 60px;
+    
+    background:orange;
+    
+    color:white;
+    
+    border:none;
+    
+    font-size:20px;
+    
+    cursor:pointer;
+    }
+    
+    
+    /* ROTATING FOOD IMAGE */
+    
+    .hero-image{
+    
+    width:500px;
+    height:500px;
+    
+    background-image:url("https://themewagon.github.io/restoran/img/hero.png");
+    
+    background-size:contain;
+    background-repeat:no-repeat;
+    
+    animation:rotate 30s linear infinite;
+    }
+    
+    
+    @keyframes rotate{
+    
+    from{
+    transform:rotate(0deg);
+    }
+    
+    to{
+    transform:rotate(360deg);
+    }
+    
+    }
+    
+    
+    
+    /* SERVICES SECTION */
+    
+    .services{
+    
+    height:450px;
+    
+    display:flex;
+    
+    justify-content:center;
+    
+    align-items:center;
+    
+    gap:40px;
+    
+    padding:40px;
+    }
+    
+    
+    /* SERVICE CARD */
+    
+    .service-card{
+    
+    width:300px;
+    height:300px;
+    
+    background:white;
+    
+    box-shadow:3px 3px 5px gray;
+    
+    border-radius:10px;
+    
+    padding:30px;
+    
+    text-align:center;
+    
+    transition:0.4s;
+    }
+    
+    
+    .service-card i{
+    
+    color:orange;
+    
+    margin-bottom:20px;
+    }
+    
+    .service-card h3{
+    
+    margin-bottom:10px;
+    font-size:22px;
+    }
+    
+    .service-card p{
+    
+    font-size:16px;
+    line-height:1.5;
+    }
+    
+    header{
+        position:absolute;
+        width:100%;
+        top:0;
+        left:0;
+        z-index:1000;
+      }
+      
+      nav{
+        background: transparent;
+      }
+    /* HOVER EFFECT */
+    
+    .service-card:hover{
+    
+    background:orange;
+    color:white;
+    transform: translateY(-10px);
+    }
+    
+    
+    .service-card:hover i{
+    
+    color:white;
+    }
+    .about-hero{
+        height:300px;
+      
+        background:
+        linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),
+        url("../images/bg-hero.jpg");
+      
+        background-size:cover;
+        background-position:center;
+      
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+      
+        color:white;
+      }
+      .active-card {
+        background: orange;
+        color: white;
+      }
+      .about-hero h1{
+        font-size:60px;
+      }
+      
+      .breadcrumb{
+        margin-top:10px;
+        font-size:16px;
+      }
+      
+      .breadcrumb span{
+        color:orange;
+      }
+      .about-container{
+        display:flex;
+        padding:80px 120px;
+        gap:60px;
+      }
+      .about-images{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:20px;
+      }
+      
+      .about-images img{
+        width:100%;
+        border-radius:10px;
+      }
+      
+      /* make layout stylish */
+      .img1{
+        grid-column:1;
+        grid-row:1;
+      }
+      
+      .img2{
+        grid-column:2;
+        grid-row:1;
+      }
+      
+      .img3{
+        grid-column:1;
+        grid-row:2;
+      }
+      
+      .img4{
+        grid-column:2;
+        grid-row:2;
+      }
+      .about-text{
+        max-width:500px;
+      }
+      
+      .about-text h4{
+        color:orange;
+      }
+      
+      .about-text h1{
+        font-size:40px;
+        margin:10px 0;
+      }
+      
+      .about-text p{
+        margin-bottom:15px;
+        line-height:1.6;
+      }
+      .stats{
+        display:flex;
+        gap:50px;
+        margin-top:20px;
+      }
+      
+      .stats h2{
+        color:orange;
+        font-size:40px;
+      }
+      .fade-down{
+        opacity:0;
+        transform:translateY(-50px);
+        animation:fadeDown 1s ease forwards;
+      }
+      
+      @keyframes fadeDown{
+        to{
+          opacity:1;
+          transform:translateY(0);
+        }
+      }
+      .service-page{
+        text-align:center;
+        padding:80px 120px;
+      }
+      .service-page h4{
+        color:orange;
+        margin-bottom:10px;
+        position:relative;
+        display:inline-block;
+      }
+      
+      .service-page h4::before,
+      .service-page h4::after{
+        content:"";
+        width:40px;
+        height:2px;
+        background:orange;
+        position:absolute;
+        top:50%;
+      }
+      
+      .service-page h4::before{
+        left:-50px;
+      }
+      
+      .service-page h4::after{
+        right:-50px;
+      }
+      
+      .service-page h1{
+        font-size:40px;
+        margin-bottom:40px;
+      }
+      .service-cards{
+        display:flex;
+        justify-content:center;
+        gap:30px;
+        flex-wrap:wrap;
+      }
+      .service-page .service-card{
+        width:280px;
+        background:white;
+        padding:30px;
+        border-radius:10px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        transition:0.4s;
+      }
+      .service-page .service-card i{
+        color:orange;
+        margin-bottom:20px;
+      }
+      .service-page .service-card:hover{
+        background:orange;
+        color:white;
+      }
+      
+      .service-page .service-card:hover i{
+        color:white;
+      }
+      .service-card:nth-child(1){ animation-delay:0.2s; }
+.service-card:nth-child(2){ animation-delay:0.4s; }
+.service-card:nth-child(3){ animation-delay:0.6s; }
+.service-card:nth-child(4){ animation-delay:0.8s; }
+.menu-section{
+    padding:80px 120px;
+    text-align:center;
+  }
+  .menu-section h4{
+    color:orange;
+    margin-bottom:10px;
+  }
+  
+  .menu-section h1{
+    font-size:40px;
+    margin-bottom:40px;
+  }
+  .menu-tabs{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-bottom:40px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:20px;
+  }
+  
+  .tab{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    cursor:pointer;
+  }
+  
+  .tab i{
+    color:orange;
+    font-size:24px;
+  }
+  
+  .tab.active{
+    border-bottom:3px solid orange;
+  }
+  .menu-items{
+    display:flex;
+    gap:40px;
+  }
+  
+  .menu-col{
+    flex:1;
+  }
+  .menu-item{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:30px;
+    border-bottom:1px solid #ddd;
+    padding-bottom:10px;
+  }
+  
+  .menu-item img{
+    width:70px;
+    height:70px;
+    border-radius:5px;
+  }
+  
+  .menu-item h3{
+    font-size:20px;
+  }
+  
+  .menu-item span{
+    margin-left:auto;
+    color:orange;
+    font-weight:bold;
+  }
+  .menu-item:nth-child(1){ animation-delay:0.2s; }
+.menu-item:nth-child(2){ animation-delay:0.4s; }
+.menu-item:nth-child(3){ animation-delay:0.6s; }
+.menu-item:nth-child(4){ animation-delay:0.8s; }
+.menu-content {
+    display: none;
+  }
+  
+  .menu-content.active {
+    display: flex;
+    gap: 40px;
+  }
+  /* DROPDOWN */
+.dropdown {
+  position: relative;
+}
+
+.dropdown > a {
+  color: white;
+  font-weight: bold;
+}
+
+/* hidden by default */
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  background: white;
+  min-width: 180px;
+  display: none;
+  flex-direction: column;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+/* when active */
+.dropdown-menu.show {
+  display: flex;
+}
+/* links inside dropdown */
+.dropdown-menu a {
+  padding: 12px 15px;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* hover effect */
+.dropdown-menu a:hover {
+  background: orange;
+  color: white;
+}
+
+.pages-link {
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+/* CONTACT SECTION */
+.contact-section {
+  padding: 80px 120px;
+  text-align: center;
+}
+
+.contact-section h4 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.contact-section h1 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+/* CONTACT INFO */
+.contact-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.contact-info h3 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  color: #555;
+}
+
+/* MAIN */
+.contact-main {
+  display: flex;
+  gap: 30px;
+}
+
+/* MAP */
+.contact-main iframe {
+  width: 50%;
+  height: 350px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* FORM */
+.contact-form {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+.contact-form button {
+  background: orange;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+}
+/* TEAM SECTION */
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.team-card {
+  width: 250px;
+  text-align: center;
+}
+
+.team-img {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.team-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+/* SOCIAL ICONS */
+.team-social {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  transition: 0.4s;
+}
+
+.team-social i {
+  background: orange;
+  color: white;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* HOVER EFFECT */
+.team-img:hover img {
+  transform: scale(1.1);
+}
+
+.team-img:hover .team-social {
+  bottom: 20px;
+}
+.section-title {
+  font-family: 'Pacifico', cursive;
+  color: orange;
+}
+/* TESTIMONIAL */
+.testimonial-card {
+  width: 300px;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: left;
+  transition: 0.4s;
+  background: white;
+}
+
+.testimonial-card .quote {
+  font-size: 30px;
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.testimonial-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* CLIENT SECTION */
+.client {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.client img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.client h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.client span {
+  font-size: 14px;
+  color: gray;
+}
+
+/* HOVER EFFECT */
+.testimonial-card:hover {
+  background: orange;
+  color: white;
+  transform: translateY(-10px);
+}
+
+.testimonial-card:hover .quote {
+  color: white;
+}
+
+.testimonial-card:hover span {
+  color: white;
+}
